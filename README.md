@@ -20,7 +20,9 @@ O sistema é composto por três serviços principais:
 [ Scraper ] ---> [ API ] ---> [ PostgreSQL ]
 
 ---
-
+## 📄 Documentação Técnica
+* [⚙️ SDD (Solution Design Document)](./docs/SDD.md) — Detalhamento da topologia de microsserviços, rede Docker, segurança via Secrets e decisões arquiteturais.
+---
 ## 📦 Repositórios Necessários
 
 Antes de executar este projeto, é necessário clonar os seguintes repositórios no mesmo diretório raiz:
